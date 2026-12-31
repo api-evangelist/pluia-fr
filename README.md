@@ -1,4 +1,4 @@
-# Pluia – données publiques et règlement d’urbanisme prouvé à la page
+# Pluia
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pluia – données publiques et règlement d’urbanisme prouvé à la page is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://pluia.fr/
+Pluia provides an online analysis of French urban planning regulations (PLU) using AI. Users can input an address or parcel to receive zoning information, applicable urbanism rules, official source citations, and a downloadable PDF report. The service aggregates public data and leverages artificial intelligence to interpret complex regulations, making urban planning insights accessible to professionals, developers, and citizens across France.
+
+**Areas:** Company · UrbanPlanning · AI · France · RealEstate
+
+## Pluia on APIs.io
+
+Everything profiled for Pluia is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pluia-fr/](https://apis.io/providers/pluia-fr/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Pluia API](https://apis.io/apis/pluia-fr/pluia-fr-api/) — Pluia API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-30); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1MeResponse](https://apis.io/schemas/pluia-fr/pluia-fr-get-api-v1-me-response/)
+- [GetApiV1ParcelsSearchResponse](https://apis.io/schemas/pluia-fr/pluia-fr-get-api-v1-parcels-search-response/)
+- [GetDossiersIdRulesResponse](https://apis.io/schemas/pluia-fr/pluia-fr-get-dossiers-id-rules-response/)
+- [GetMeResponse](https://apis.io/schemas/pluia-fr/pluia-fr-get-me-response/)
+- [PostDossiersIdChecksRequest](https://apis.io/schemas/pluia-fr/pluia-fr-post-dossiers-id-checks-request/)
+- [PostMcpRequest](https://apis.io/schemas/pluia-fr/pluia-fr-post-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pluia Fr Context](https://apis.io/jsonld/pluia-fr/pluia-fr-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Pluia API Rules](https://apis.io/rules/pluia-fr/pluia-fr-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Pluia Authentication](https://apis.io/security/pluia-fr/pluia-fr-authentication/)
+- [Pluia Domain Security](https://apis.io/security/pluia-fr/pluia-fr-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Pluia Plans Pricing](https://apis.io/plans/pluia-fr/pluia-fr-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pluia.fr/)
+- [Documentation](https://pluia.fr/api/v1/docs)
+- [API reference](https://pluia.fr/llms.txt)
+- [Pricing](https://pluia.fr/pricing)
+- [Support](https://pluia.fr/support)
+- [Terms of service](https://pluia.fr/cgu)
+- [Privacy policy](https://pluia.fr/confidentialite)
+
+## API Evangelist rating
+
+**Kin Score 49.1** — developing · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 39.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 19.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pluia-fr/](https://apis.io/providers/pluia-fr/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Pluia: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pluia-fr/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
